@@ -1,8 +1,8 @@
+[![Package CI](https://github.com/caravagnalab/revolver/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/revolver/actions/workflows/package-ci.yaml)
 
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/caravagnalab/revolver/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/caravagnalab/revolver/actions/workflows/R-CMD-check.yaml)
-[![pkgdown](https://github.com/caravagnalab/revolver/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/revolver/actions/workflows/pkgdown.yaml)
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Citations](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.semanticscholar.org%2Fgraph%2Fv1%2Fpaper%2FDOI%3A10.1038%2Fs41592-018-0108-x%3Ffields%3DcitationCount&query=%24.citationCount&label=citations&color=blue)](https://www.semanticscholar.org/paper/f58bb5b0e1b220575d44372c909f9ef195ffe067)
 [![GitHub stars](https://img.shields.io/github/stars/caravagnalab/revolver?style=flat&color=yellow)](https://github.com/caravagnalab/revolver/stargazers)

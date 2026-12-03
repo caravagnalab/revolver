@@ -23,3 +23,6 @@ inst/doc
 ^_pkgdown\.yml$
 ^docs$
 ^pkgdown$
+^\.ci-library$
+^_ci-check$
+^_site$

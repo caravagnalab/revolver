@@ -42,3 +42,6 @@ vignettes/*.html
 *.o
 *.so
 *.dll
+.ci-library/
+_ci-check/
+_site/

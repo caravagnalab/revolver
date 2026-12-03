@@ -1,0 +1,23 @@
+
+:root{--doc-ink:#202636;--doc-muted:#51596a;--doc-line:#dadce5}
+html{scroll-padding-top:5rem}body{color:var(--doc-ink)}
+.page-header .logo{object-fit:contain;max-width:107px;max-height:124px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.template-home .sourceCode pre{border:1px solid var(--doc-line);border-radius:0;padding:15px}
+.template-home aside li{overflow-wrap:anywhere}
+
+:root{--doc-ink:#17263a}.navbar{background:#152c43!important;border-bottom:1px solid #2e485d}
+.navbar .navbar-brand,.navbar .nav-link,.navbar .navbar-text,.navbar .dropdown-toggle{color:#fff!important}
+.navbar .navbar-toggler{background:#eef3f8}.template-home>.row{display:grid;grid-template-columns:minmax(210px,.8fr) minmax(0,3fr);column-gap:2.4rem}
+.template-home>.row>*{width:auto}.template-home main{grid-column:2;grid-row:1;padding-left:0}
+.template-home aside{grid-column:1;grid-row:1;background:#edf2f7;padding:1.25rem;margin-top:1rem;align-self:start}
+.template-home aside h2{font:700 .83rem/1.3 system-ui;text-transform:uppercase;letter-spacing:.065em;margin-top:1.2rem}
+.template-home aside h2:first-child{margin-top:0}.template-home .page-header{border-bottom:1px solid #cfd8e1}
+a{color:#155a76}
+@media(max-width:845px){.template-home>.row{display:flex}.template-home main{padding-left:.75rem}.template-home aside{margin:1rem .7rem 0;width:calc(100% - 1.4rem)}}
+
+@media(max-width:845px){.template-home>.row{display:block}.template-home>.row>*{max-width:100%;min-width:0}.template-home aside{width:auto}.template-home pre{max-width:100%;overflow-x:auto}}
+
+.template-home aside .lab_status p,.template-home aside .lab_support p{margin-bottom:.55rem}
+.template-home aside img{max-width:100%;height:auto}.template-home .sourceCode pre{overflow-x:auto}
+.navbar .dropdown-menu a{color:#17263a}
